@@ -1,6 +1,3 @@
-### **3. Quick-Start.md**
-# Quick Start Guide
-
 Get Python Manager running in 5 minutes!
 
 ## 🚀 Fast Setup
