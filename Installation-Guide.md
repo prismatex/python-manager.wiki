@@ -59,5 +59,7 @@ View logs to ensure they're being captured
 Next Steps
 
 See [[Quick Start]] for basic usage
+
 Check [[Configuration]] to customize settings
+
 Read [[Managing Scripts]] to add your own scripts
