@@ -31,7 +31,7 @@ Location: `py_manager/config.json`
 
 Manager Settings
 
-port
+port\r\n
 Type: integer
 Default: 8080
 Description: Port for the API server
