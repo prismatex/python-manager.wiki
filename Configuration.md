@@ -61,7 +61,7 @@ Description: How often to check script status
 
 
 
-auto_restart_max_attempts
+## auto_restart_max_attempts
 
 Type: integer
 
@@ -71,7 +71,7 @@ Description: Maximum restart attempts before giving up
 
 
 
-auto_restart_delay_seconds
+## auto_restart_delay_seconds
 
 Type: integer
 
@@ -81,19 +81,31 @@ Description: Delay between restart attempts
 
 
 
-Script Configuration
-Required Fields
-id
+### Script Configuration
+
+
+## Required Fields
+
+# id
+
 Type: string
+
 Description: Unique identifier for the script
+
 Example: "data_processor"
 
-name
+
+# name
+
 Type: string
+
 Description: Display name in the UI
+
 Example: "Data Processing Service"
 
+
 path
+
 Type: string
 Description: Path to the Python script
 Example: "scripts/processor.py"
