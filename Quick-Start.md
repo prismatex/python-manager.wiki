@@ -1,5 +1,4 @@
 ### **3. Quick-Start.md**
-```markdown
 # Quick Start Guide
 
 Get Python Manager running in 5 minutes!
