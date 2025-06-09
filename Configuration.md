@@ -31,10 +31,14 @@ Location: `py_manager/config.json`
 
 Manager Settings
 
-port\r\n
+port
+
 Type: integer
+
 Default: 8080
+
 Description: Port for the API server
+
 
 log_retention_days
 Type: integer
