@@ -29,9 +29,9 @@ Location: `py_manager/config.json`
 }
 ```
 
-### Manager Settings
+## Manager Settings
 
-## port
+### port
 
 Type: integer
 
@@ -41,7 +41,7 @@ Description: Port for the API server
 
 
 
-## log_retention_days
+### log_retention_days
 
 Type: integer
 
@@ -51,7 +51,7 @@ Description: Days to keep old log files
 
 
 
-## check_interval_seconds
+### check_interval_seconds
 
 Type: integer
 
@@ -61,7 +61,7 @@ Description: How often to check script status
 
 
 
-## auto_restart_max_attempts
+### auto_restart_max_attempts
 
 Type: integer
 
@@ -71,7 +71,7 @@ Description: Maximum restart attempts before giving up
 
 
 
-## auto_restart_delay_seconds
+### auto_restart_delay_seconds
 
 Type: integer
 
@@ -81,10 +81,10 @@ Description: Delay between restart attempts
 
 
 
-### Script Configuration
+# Script Configuration
 
 
-### Required Fields
+## Required Fields
 
 ### id
 
@@ -104,43 +104,74 @@ Description: Display name in the UI
 Example: "Data Processing Service"
 
 
-path
+### path
 
 Type: string
+
 Description: Path to the Python script
+
 Example: "scripts/processor.py"
 
 
-Optional Fields
 
-args
+## Optional Fields
+
+### args
+
 Type: array
+
 Default: []
+
 Description: Command-line arguments
+
 Example: ["--config", "prod.json"]
 
-auto_restart
+
+
+### auto_restart
+
 Type: boolean
+
 Default: true
+
 Description: Restart automatically on failure
 
-enabled
+
+
+### enabled
+
 Type: boolean
+
 Default: true
+
 Description: Whether script appears in UI
 
-max_memory_mb
+
+
+### max_memory_mb
+
 Type: integer
+
 Default: 512
+
 Description: Memory limit (informational)
 
-log_file
+
+
+### log_file
+
 Type: string
+
 Default: "{id}.log"
+
 Description: Log file name
 
-API Configuration
+
+
+## API Configuration
+
 Location: py_manager/api_config.json
+
 ```json
 {
   "api": {
@@ -154,21 +185,24 @@ Location: py_manager/api_config.json
 }
 ```
 
-Environment Variables
+
+## Environment Variables
 You can override settings with environment variables:
 
 PM_API_PORT: Override API port
 PM_LOG_LEVEL: Set logging level (DEBUG, INFO, WARNING, ERROR)
 PM_CONFIG_PATH: Custom config file location
 
-Hot Reload
+
+## Hot Reload
 Configuration changes can be reloaded without restarting:
 
 Edit config.json
 Click "Reload Config" in web interface
 New scripts appear immediately
 
-Best Practices
+
+# Best Practices
 
 Use descriptive IDs: Choose meaningful script identifiers
 Set appropriate memory limits: Monitor actual usage
