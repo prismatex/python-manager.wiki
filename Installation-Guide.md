@@ -15,10 +15,14 @@ This guide walks you through installing Python Manager on your system.
 ```bash
 git clone https://github.com/prismatex/python-manager.git
 cd python-manager
-2. Create Virtual Environment (Recommended)
+```
+
+### 2. Create Virtual Environment (Recommended)
 Windows:
+```bash
 cmdpython -m venv venv
 venv\Scripts\activate
+```
 Linux/macOS:
 bashpython3 -m venv venv
 source venv/bin/activate
