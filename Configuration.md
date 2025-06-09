@@ -40,25 +40,46 @@ Default: 8080
 Description: Port for the API server
 
 
+
 log_retention_days
+
 Type: integer
+
 Default: 7
+
 Description: Days to keep old log files
 
+
+
 check_interval_seconds
+
 Type: integer
+
 Default: 5
+
 Description: How often to check script status
 
+
+
 auto_restart_max_attempts
+
 Type: integer
+
 Default: 3
+
 Description: Maximum restart attempts before giving up
 
+
+
 auto_restart_delay_seconds
+
 Type: integer
+
 Default: 10
+
 Description: Delay between restart attempts
+
+
 
 Script Configuration
 Required Fields
