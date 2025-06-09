@@ -1,5 +1,3 @@
-# Installation Guide
-
 This guide walks you through installing Python Manager on your system.
 
 ## Prerequisites
