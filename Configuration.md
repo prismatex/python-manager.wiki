@@ -84,9 +84,9 @@ Description: Delay between restart attempts
 ### Script Configuration
 
 
-## Required Fields
+### Required Fields
 
-# id
+### id
 
 Type: string
 
@@ -95,7 +95,7 @@ Description: Unique identifier for the script
 Example: "data_processor"
 
 
-# name
+### name
 
 Type: string
 
