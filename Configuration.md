@@ -29,9 +29,9 @@ Location: `py_manager/config.json`
 }
 ```
 
-Manager Settings
+### Manager Settings
 
-port
+## port
 
 Type: integer
 
@@ -41,7 +41,7 @@ Description: Port for the API server
 
 
 
-log_retention_days
+## log_retention_days
 
 Type: integer
 
@@ -51,7 +51,7 @@ Description: Days to keep old log files
 
 
 
-check_interval_seconds
+## check_interval_seconds
 
 Type: integer
 
