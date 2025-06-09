@@ -18,22 +18,36 @@ cd python-manager
 ```
 
 ### 2. Create Virtual Environment (Recommended)
+
 Windows:
-```bash
-cmdpython -m venv venv
+```cmd
+python -m venv venv
 venv\Scripts\activate
 ```
+
 Linux/macOS:
-bashpython3 -m venv venv
+```bash
+python3 -m venv venv
 source venv/bin/activate
-3. Install Dependencies
-bashpip install -r requirements.txt
-4. Download Socket.IO (if needed)
-bashpython download_socketio.py
-5. Start the Manager
-bashpython start_manager.py
+```
+
+### 3. Install Dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Download Socket.IO (if needed)
+```bash
+python download_socketio.py
+```
+
+### 5. Start the Manager
+```bash
+python start_manager.py
+```
 Choose option 1 for the all-in-one server (recommended).
-6. Access the Web Interface
+
+### 6. Access the Web Interface
 Open your browser and navigate to:
 http://localhost:5000
 Verify Installation
